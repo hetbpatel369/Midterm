@@ -1,14 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Het Patel</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Het Patel</title>
+  
+  <link href="css/styles.css" rel="stylesheet">
 </head>
 <body>
-    <header></header>
-    <main></main>
-    <footer></footer>
+
+  <header class="mb-5 light-gray-header">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        
+        <div class="d-flex align-items-center nav">
+          <a class="nav-link" href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank">HTML5</a>
+          <a class="nav-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">JavaScript</a>
+          <a class="nav-link" href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">CSS</a>
+        </div>
+        
+        <div class="d-flex align-items-center">
+          <div class="btn-group">
+            <button class="btn btn-secondary btn-sm" data-bs-theme-value="dark">
+              Dark
+            </button>
+          </div>
+          <div class="btn-group me-2">
+            <button class="btn btn-light btn-sm" data-bs-theme-value="light"> 
+              Light
+            </button>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm"> 
+            Contact Me
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="row mb-3">
+      <div class="col-2">
+        <h1>Factorial calculator.</h1> 
+        <p class="text-muted">n! = 1x2x3 ... xn.</p>
+        <p class="text-muted">e.g. 5! = 120.</p>
+      </div>
+
+      <div class="col-10 d-flex align-items-center">
+        <input type="number" class="form-control" id="numberInput" placeholder="Enter a number"> 
+      </div>
+    </div>
     
+    <div class="row">
+      <div class="col-2 d-flex justify-content-end align-items-start pt-3">
+        <button class="btn btn-secondary" onclick="calculatePower()"> 
+          Enter
+        </button>
+      </div>
+      
+      <div class="col-10 d-flex align-items-center">
+        <div id="output" class="output-screen p-2 w-100"> 
+          Output will be displayed here… 
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center light-gray-header mt-auto">
+    Simple factorial calculator © 2025
+  </footer>
+
+  <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/darkmodetoggle.js"></script>
+  
+  <script src="js/main.js"></script>
 </body>
 </html>

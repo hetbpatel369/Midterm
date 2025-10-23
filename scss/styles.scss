@@ -1,0 +1,9 @@
+$primary: red;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+h1 {
+  color: $primary;
+}
+
+
