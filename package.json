@@ -1,0 +1,23 @@
+{
+  "name": "midterm",
+  "version": "1.0.0",
+  "description": "This is my Midterm Project",
+  "keywords": [
+    "Midterm"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hetbpatel369"
+  },
+  "license": "MIT",
+  "author": "Het Patel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "scss": "^0.2.4"
+  }
+}
